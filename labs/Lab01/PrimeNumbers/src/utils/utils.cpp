@@ -22,7 +22,7 @@ bool isPrime(int n) {
 bool isTwinPrime(int n) {
     // Twin primes: pairs of primes that differ by 2 (e.g., 11, 13).
     // Check if n is prime and either (n-2) or (n+2) is also prime.
-    return false;
+    return isPrime(n) && (isPrime(n-2) || isPrime(n+2));
 }
 
 bool isMersennePrime(int n) {
@@ -88,7 +88,9 @@ bool isLeftTruncatablePrime(int n) {
 bool isRightTruncatablePrime(int n) {
     // Right-truncatable: remains prime when digits removed from right (e.g., 7393 -> 739 -> 73 -> 7).
     // Repeatedly remove rightmost digit; verify each resulting number is prime.
-    return false;
+    while (isPrime(n)) n = n/10;
+    return n==0;
+
 }
 
 bool isTruncatablePrime(int n) {

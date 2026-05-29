@@ -9,8 +9,9 @@ int main() {
     // Run solution tests from src/tests/tests.json
     std::cout << "\n--- Solution tests ---\n";
     testSolution("isPrime");
-    /*
     testSolution("isTwinPrime");
+    testSolution("isRightTruncatablePrime");
+    /*
     testSolution("isMersennePrime");
     testSolution("isFermatPrime");
     testSolution("isSophieGermainPrime");
@@ -21,7 +22,6 @@ int main() {
     testSolution("isBalancedPrime");
     testSolution("isPalindromicPrime");
     testSolution("isLeftTruncatablePrime");
-    testSolution("isRightTruncatablePrime");
     testSolution("isTruncatablePrime");
     testSolution("satisfies6kPlusMinus1Form");
     */
